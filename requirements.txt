@@ -1,6 +1,8 @@
+
+--extra-index-url https://download.pytorch.org/whl/cpu
 streamlit
-numpy<3
+torch==2.14.1+cpu
+numpy
 pandas
 scikit-learn==1.6.1
 joblib
-torch==2.14.1
